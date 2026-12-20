@@ -1,0 +1,18 @@
+{
+  "workspace": {
+    "path": "${workspaceFolder}\\Seekfree_CYT2BL3_Opensource_Library\\project\\iar\\cyt2bl3.eww"
+  },
+  "workspaces": {
+    "${workspaceFolder}\\Seekfree_CYT2BL3_Opensource_Library\\project\\iar\\cyt2bl3.eww": {
+      "configs": {
+        "${workspaceFolder}\\Seekfree_CYT2BL3_Opensource_Library\\project\\iar\\project_config\\cyt2bl3.ewp": "Debug"
+      },
+      "selected": {
+        "path": "${workspaceFolder}\\Seekfree_CYT2BL3_Opensource_Library\\project\\iar\\project_config\\cyt2bl3.ewp"
+      }
+    }
+  },
+  "workbench": {
+    "path": "D:\\IAR Systems\\Embedded Workbench 9.2"
+  }
+}
