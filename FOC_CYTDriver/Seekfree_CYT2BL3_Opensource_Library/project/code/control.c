@@ -25,9 +25,9 @@ float target_speed=0;
 void Control_Init(void)
 {
     PID_Posi_Init(&Angle_Mode_AnglePid,60,0,0,1000,Control_T*100);
-    PID_Posi_Init(&Angle_Mode_OmegaPid,-0.005,0,0,0,Control_T*10);
+    PID_Posi_Init(&Angle_Mode_OmegaPid,-0.0005,0,0,0,Control_T*10);
     PID_Posi_Init(&Angle_Mode_CurrentPid,3.2,0.6,0,1,Control_T);
-    PID_Posi_Init(&Speed_Mode_OmegaPid,-0.005,0,0,1000,Control_T);
+    PID_Posi_Init(&Speed_Mode_OmegaPid,-0.001,-0.0001,0,10000,Control_T);
     PID_Posi_Init(&Speed_Mode_CurrentPid,3.2,0.6,0,1,Control_T);
     PID_Posi_Init(&ParkD_Pid,2,0.1,0,100,Control_T);//0.00001
     Motor_Mode=Closed;
